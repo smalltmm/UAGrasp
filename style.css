@@ -53,7 +53,7 @@ figure + h3 { margin-top: 32px; }
 .clips figcaption strong { font-size: 19px; }
 .clips figcaption span { font-size: 14px; color: #565656; }
 .clips video { display: block; width: 100%; max-width: 100%; aspect-ratio: 9 / 16; background: #161616; border-radius: 6px; }
-#videos { width: min(1440px, calc(100% - 48px)); scroll-margin-top: 16px; }
+#videos { scroll-margin-top: 16px; }
 #videos > h2, #videos > p { max-width: 850px; margin-inline: auto; }
 @media (max-width: 900px) { .clips { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 500px) { .clips { grid-template-columns: 1fr; } }
@@ -74,6 +74,5 @@ footer { margin-top: 46px; padding: 18px 24px 26px; text-align: center; font-siz
   h2, .abstract h2 { font-size: 28px; }
   .overview { margin-block: 25px; }
   .section { padding-top: 30px; }
-  #videos { width: calc(100% - 36px); }
   .abstract p, figcaption { text-align: left; }
 }
