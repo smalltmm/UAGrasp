@@ -48,7 +48,7 @@ h2 { font-size: 31px; margin-bottom: 20px; text-wrap: balance; }
 h3 { font-size: 21px; margin: 0 0 16px; }
 figure + h3 { margin-top: 32px; }
 .paper + .paper { margin-left: 4px; }
-.clips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 18px; margin-top: 24px; }
+.clips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 20px; margin-top: 24px; }
 .clips figcaption { display: grid; margin: 0 0 8px; text-align: center; }
 .clips figcaption strong { font-size: 19px; }
 .clips figcaption span { font-size: 14px; color: #565656; }
