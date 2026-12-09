@@ -52,7 +52,9 @@ figure + h3 { margin-top: 32px; }
 .clips figcaption { display: grid; margin: 0 0 8px; text-align: center; }
 .clips figcaption strong { font-size: 19px; }
 .clips figcaption span { font-size: 14px; color: #565656; }
+.video-frame { position: relative; }
 .clips video { display: block; width: 100%; max-width: 100%; aspect-ratio: 9 / 16; background: #161616; border-radius: 6px; }
+.video-overlay { position: absolute; z-index: 1; left: 0; bottom: 40px; padding: 4px 11px; color: #fff; background: rgb(128 128 128 / 88%); border-radius: 0 7px 0 6px; font-size: 12px; line-height: 1.15; white-space: pre-line; pointer-events: none; }
 #videos { scroll-margin-top: 16px; }
 #videos > h2, #videos > p { max-width: 850px; margin-inline: auto; }
 @media (max-width: 900px) { .clips { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
