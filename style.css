@@ -27,7 +27,6 @@ h1 { font-size: 40px; text-wrap: balance; }
   text-decoration: none;
 }
 .paper:hover { background: #1d1d1d; }
-.paper:disabled { font: inherit; border: 0; background: #e8e8e8; color: #595959; }
 .masthead h1 { max-width: 1000px; margin-inline: auto; }
 .section > p + h3 { margin-top: 24px; }
 .comparisons { display: grid; gap: 20px; }
