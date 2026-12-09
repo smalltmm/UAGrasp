@@ -62,8 +62,8 @@ figure + h3 { margin-top: 32px; }
   border: 1px solid #e3e3e3;
   border-radius: 6px;
   font-size: 14px;
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
+  white-space: pre;
+  overflow-x: auto;
 }
 #copy-bibtex {
   padding: 6px 12px;
