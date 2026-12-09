@@ -7,6 +7,7 @@
   <meta name="description" content="Project page for an uncertainty-aware vision-language grasping framework, with benchmark results and a five-object real-robot evaluation.">
   <link rel="stylesheet" href="style.css">
   <script defer src="videos.js"></script>
+  <script defer src="citation.js"></script>
 </head>
 <body>
   <header class="masthead">
@@ -138,6 +139,19 @@
           <video controls muted playsinline preload="none" src="assets/videos/sponge-cluttered.mp4?v=2" poster="assets/posters/sponge-cluttered.jpg?v=2" aria-label="Dish Sponge, cluttered"></video>
         </figure>
       </div>
+    </section>
+    <section class="body-width section" id="citation" aria-labelledby="citation-heading">
+      <h2 id="citation-heading">Citation</h2>
+      <p>If you use this work in your research, please cite our paper.</p>
+      <pre><code id="bibtex">@inproceedings{cao2026uncertainty,
+  title     = {Uncertainty-Aware Vision-Language Models for Target-Oriented Robotic Manipulation},
+  author    = {Cao, Hu and Wang, Jiayi and Zhang, Xiuwei and Ma, Yunpu and Chen, Guang and Tresp, Volker and Knoll, Alois},
+  booktitle = {2026 International Conference on Embodied Human-Robot Intelligence (EHRI)},
+  year      = {2026},
+  note      = {Accepted for publication}
+}</code></pre>
+      <button type="button" id="copy-bibtex" hidden>Copy BibTeX</button>
+      <span id="citation-status" role="status"></span>
     </section>
   </main>
 </body>
