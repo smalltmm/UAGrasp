@@ -49,10 +49,11 @@ h3 { font-size: 21px; margin: 0 0 16px; }
 figure + h3 { margin-top: 32px; }
 .paper + .paper { margin-left: 4px; }
 .clips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 20px; margin-top: 24px; }
+.clips > figure { min-width: 0; }
 .clips figcaption { display: grid; margin: 0 0 8px; text-align: center; }
 .clips figcaption strong { font-size: 19px; }
 .clips figcaption span { font-size: 14px; color: #565656; }
-.clips video { display: block; width: 100%; aspect-ratio: 9 / 16; background: #161616; border-radius: 6px; }
+.clips video { display: block; width: 100%; max-width: 100%; aspect-ratio: 9 / 16; background: #161616; border-radius: 6px; }
 #videos { width: min(1440px, calc(100% - 48px)); scroll-margin-top: 16px; }
 #videos > h2, #videos > p { max-width: 850px; margin-inline: auto; }
 @media (max-width: 900px) { .clips { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

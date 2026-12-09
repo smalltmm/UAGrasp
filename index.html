@@ -18,7 +18,7 @@
   <main>
     <div class="body-width overview">
       <figure>
-        <a href="assets/overview.png" target="_blank" rel="noopener"><img src="assets/overview.png" width="2051" height="998" alt="System overview showing the robot, camera, instruction, grasp pose, target mask and uncertainty map."></a>
+        <a href="assets/overview.png" target="_blank" rel="noopener"><img src="assets/overview.png" width="3846" height="2075" alt="System overview showing the robot, camera, instruction, grasp pose, target mask and uncertainty map."></a>
         <figcaption>Given a tabletop image and a request such as &ldquo;Pass the Mega Pack corn flakes box,&rdquo; the model locates the target and predicts where to grasp it. A spatial uncertainty map shows how the predicted dispersion varies across the scene.</figcaption>
       </figure>
     </div>
@@ -29,12 +29,12 @@
     <section class="body-width section">
       <h2>Grasping Framework</h2>
       <figure>
-        <a href="assets/framework.png" target="_blank" rel="noopener"><img src="assets/framework.png" width="1977" height="748" alt="CLIP encoders, multimodal feature pyramid, attention decoder, segmentation and probabilistic grasp heads." loading="lazy"></a>
+        <a href="assets/framework.png" target="_blank" rel="noopener"><img src="assets/framework.png" width="2144" height="775" alt="CLIP encoders, multimodal feature pyramid, attention decoder, segmentation and probabilistic grasp heads." loading="lazy"></a>
         <figcaption>CLIP encodes the RGB image and the instruction. The decoder combines their features to predict the target mask and a Gaussian distribution for each grasp parameter at each pixel. Training uses the continuous ranked probability score to learn both the mean and the spread of the predictions.</figcaption>
       </figure>
       <h3>Flow Attention decoder</h3>
       <figure>
-        <a href="assets/decoder.png" target="_blank" rel="noopener"><img src="assets/decoder.png" width="2100" height="978" alt="Decoder diagram showing source competition, sink allocation and cross-attention to text tokens." loading="lazy"></a>
+        <a href="assets/decoder.png" target="_blank" rel="noopener"><img src="assets/decoder.png" width="2655" height="1238" alt="Decoder diagram showing source competition, sink allocation and cross-attention to text tokens." loading="lazy"></a>
         <figcaption>Visual tokens exchange information through source competition and sink allocation. Cross-attention then relates the refined visual features to the words in the instruction.</figcaption>
       </figure>
     </section>
@@ -52,12 +52,12 @@
       <h2>Real-World Robot Experiments</h2>
       <h3>Tabletop layouts</h3>
       <figure>
-        <a href="assets/setups.png" target="_blank" rel="noopener"><img src="assets/setups.png" width="2086" height="560" alt="Isolated, scattered and cluttered tabletop arrangements beside the placement bin." loading="lazy"></a>
+        <a href="assets/setups.png" target="_blank" rel="noopener"><img src="assets/setups.png" width="1673" height="459" alt="Isolated, scattered and cluttered tabletop arrangements beside the placement bin." loading="lazy"></a>
         <figcaption>The AgileX Nero arm picks a named object and places it in the bin. The three layouts test the same five targets alone, among separated objects, and in dense clutter.</figcaption>
       </figure>
       <h3>A glue stick in clutter</h3>
       <figure>
-        <a href="assets/trial.png" target="_blank" rel="noopener"><img src="assets/trial.png" width="2092" height="837" alt="Instruction, wrist-camera RGB image, predicted grasp, aligned depth, and the robot picking and placing a glue stick." loading="lazy"></a>
+        <a href="assets/trial.png" target="_blank" rel="noopener"><img src="assets/trial.png" width="1803" height="667" alt="Instruction, wrist-camera RGB image, predicted grasp, aligned depth, and the robot picking and placing a glue stick." loading="lazy"></a>
         <figcaption>For &ldquo;Grab the glue stick,&rdquo; the model selects the highest-ranked grasp from the RGB image. Aligned depth from the wrist-mounted Intel RealSense D435 maps the grasp into 3D for the pick and place.</figcaption>
       </figure>
       <h3>Pick-and-place success</h3>
